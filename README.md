@@ -1,10 +1,3 @@
-Here is a draft of a **README.md** for your GitHub repository, based on the details from the RevShare site ([https://revshare.dev/](https://revshare.dev/)). Please review and customize it (especially replace placeholders like `YOUR_PROJECT_NAME`, `YOUR_REPOSITORY_URL`, `DESCRIPTION`, etc.) to match your project exactly.
-
----
-
-````markdown
-# YOUR_PROJECT_NAME
-
 [![Website](https://img.shields.io/website?url=https://revshare.dev/)](https://revshare.dev/)
 
 ## Overview  
@@ -94,10 +87,3 @@ This repository is licensed under the **MIT License** — see the [LICENSE](LICE
 * Built on the foundation of the RevShare token launchpad platform: [revshare.dev](https://revshare.dev/)
 * Thanks to the RevShare community and documentation for guidance and inspiration.
 
-```
-
----
-
-If you send me a little more detail about *what part of RevShare you’re using / what your project does*, I can tailor the README further — e.g., include code samples, API endpoints, CI/CD steps, etc. Would you like that?
-::contentReference[oaicite:1]{index=1}
-```
